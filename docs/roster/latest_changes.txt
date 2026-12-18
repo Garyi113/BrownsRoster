@@ -1,28 +1,9 @@
 Browns roster database changes
-Snapshot date: 2026-12-17
-Updated at: 2026-12-17T09:33:47-05:00
+Snapshot date: 2026-12-18
+Updated at: 2026-12-18T06:00:06-05:00
 Current player count: 80
 
-Added players:
-- #89 Dillon Bell (WR, 6-0, 209 lbs, Active)
-- #53 Germaine Pratt (LB, 6-3, 250 lbs, Practice Squad)
-- #37 Ulysses Bentley IV (RB, 5-10, 200 lbs, Practice Squad)
-
-Removed players:
-- #38 Jaleel McLaughlin (RB, 5-7, 187 lbs, Active)
-
 Changed players:
-- Austin Blaske: Age: 24 -> 25
-- Carsen Ryan: Roster status: Practice Squad -> Active
-- Carson Schwesinger: Roster status: Active -> Reserve/Injured
-- Denzel Boston: Age: 22 -> 23
-- Deshaun Watson: Roster status: Active -> Reserve/Injured
-- Hassan Haskins: Age: 26 -> 27
-- Michael Burton: Roster status: Active -> Reserve/Injured
-- Myles Harden: Age: 24 -> 25
-- Nadame Tucker: Number: 53 -> 60
-- Noah Igbinoghene: Age: 26 -> 27
-- Raheim Sanders: Roster status: Reserve/Injured -> Active
-- Zaire Mitchell-Paden: Roster status: Practice Squad -> Active
-- Zion Johnson: Age: 26 -> 27
+- Elgton Jenkins: Position: C/G -> C
+- Toriano Pride Jr.: Age: 22 -> 23
 
