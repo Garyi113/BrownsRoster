@@ -1,9 +1,6 @@
 Browns roster database changes
-Snapshot date: 2026-12-18
-Updated at: 2026-12-18T06:00:06-05:00
+Snapshot date: 2026-12-19
+Updated at: 2026-12-19T06:00:06-05:00
 Current player count: 80
 
-Changed players:
-- Elgton Jenkins: Position: C/G -> C
-- Toriano Pride Jr.: Age: 22 -> 23
-
+No roster changes found compared with the previous published database.
