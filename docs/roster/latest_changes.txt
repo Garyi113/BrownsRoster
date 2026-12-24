@@ -1,13 +1,6 @@
 Browns roster database changes
-Snapshot date: 2026-12-23
-Updated at: 2026-12-23T06:00:05-05:00
+Snapshot date: 2026-12-24
+Updated at: 2026-12-24T06:00:05-05:00
 Current player count: 80
 
-Added players:
-- #38 Isaiah Johnson (CB, 6-3, 205 lbs, Practice Squad)
-- #62 Jay'Viar Suggs (DT, 6-3, 299 lbs, Practice Squad)
-
-Removed players:
-- #37 Ulysses Bentley IV (RB, 5-10, 200 lbs, Practice Squad)
-- #69 Zion Logue (DT, 6-6, 325 lbs, Practice Squad)
-
+No roster changes found compared with the previous published database.
