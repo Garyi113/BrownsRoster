@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-25",
-  "updatedAt": "2026-12-25T06:00:04-05:00",
+  "version": "2026-12-26",
+  "updatedAt": "2026-12-26T06:00:03-05:00",
   "playerCount": 80,
-  "sha256": "835174e21efd91982bec3a064d8e87d6f55af048bb0fc3e4900c6afda1173aca",
+  "sha256": "2424259ab646f6b4d5e48eae37788da80cb85d93aa9200746a6d88c1b2e4709d",
   "databaseUrl": "https://garyi113.github.io/BrownsRoster/roster/browns.db",
-  "archiveDatabaseUrl": "https://garyi113.github.io/BrownsRoster/roster/archive/browns-2026-12-25-835174e21efd.db",
+  "archiveDatabaseUrl": "https://garyi113.github.io/BrownsRoster/roster/archive/browns-2026-12-26-2424259ab646.db",
   "changesUrl": "https://garyi113.github.io/BrownsRoster/roster/latest_changes.txt"
 }

@@ -1,0 +1,8 @@
+Browns roster database changes
+Snapshot date: 2026-12-26
+Updated at: 2026-12-26T06:00:03-05:00
+Current player count: 80
+
+Changed players:
+- Elgton Jenkins: Age: 30 -> 31
+
