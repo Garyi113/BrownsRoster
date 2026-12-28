@@ -1,0 +1,8 @@
+Browns roster database changes
+Snapshot date: 2026-12-28
+Updated at: 2026-12-28T06:00:01-05:00
+Current player count: 80
+
+Changed players:
+- Dillon Gabriel: Age: 25 -> 26
+
