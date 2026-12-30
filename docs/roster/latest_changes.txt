@@ -1,6 +1,12 @@
 Browns roster database changes
-Snapshot date: 2026-12-29
-Updated at: 2026-12-29T06:00:04-05:00
-Current player count: 80
+Snapshot date: 2026-12-30
+Updated at: 2026-12-30T06:00:06-05:00
+Current player count: 81
 
-No roster changes found compared with the previous published database.
+Added players:
+- #65 Chris Smith (DT, 6-1, 305 lbs, Practice Squad)
+
+Changed players:
+- Krys Barnes: Roster status: Practice Squad -> Active
+- Maliek Collins: Roster status: Active -> Reserve/Injured
+
